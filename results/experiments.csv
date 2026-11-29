@@ -1,0 +1,5 @@
+model,n_features,cv_macroF1_mean,cv_std,train_macroF1,test_macroF1
+0_baseline_cosine_LR,1,0.3976,0.0267,0.4049,0.3606
+1_LogReg_all,17,0.4252,0.0335,0.4624,0.407
+2_RandomForest,17,0.4691,0.0141,0.87,0.4869
+3_HistGB,17,0.4569,0.0285,0.7183,0.4775

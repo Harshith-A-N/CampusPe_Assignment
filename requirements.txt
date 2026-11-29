@@ -1,0 +1,11 @@
+streamlit
+pypdf
+joblib
+pandas
+numpy
+scikit-learn==1.6.1
+scipy
+matplotlib
+datasets
+# only needed to re-run the optional embedding experiment in the notebook:
+sentence-transformers

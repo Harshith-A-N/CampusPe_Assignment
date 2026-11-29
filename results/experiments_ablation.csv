@@ -1,0 +1,5 @@
+features,n,cv_macroF1,test_macroF1
+JD-only,6,0.372,0.354
+Resume-only,5,0.414,0.436
+Pair-only (match),6,0.448,0.419
+All 17,17,0.469,0.487

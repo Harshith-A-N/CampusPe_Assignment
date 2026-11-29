@@ -1,0 +1,4 @@
+model,cv_macroF1_mean,cv_std,train_macroF1,test_macroF1
+8_RF_regularized_noEmb,0.4546,0.0195,0.6209,0.4665
+9_RF_original_noEmb,0.4691,0.0141,0.87,0.4869
+10_HistGB_regularized_noEmb,0.4518,0.0197,0.6316,0.4674

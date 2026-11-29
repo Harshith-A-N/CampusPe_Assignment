@@ -1,0 +1,5 @@
+model,n_features,cv_macroF1_mean,cv_std,train_macroF1,test_macroF1
+4_baseline_emb_cos_LR,1,0.3911,0.0322,0.397,0.3624
+5_LogReg_all+emb,22,0.4202,0.0463,0.474,0.4212
+6_RF_regularized+emb,22,0.452,0.0252,0.6454,0.4413
+7_HistGB+emb,22,0.4511,0.0183,0.6524,0.4476

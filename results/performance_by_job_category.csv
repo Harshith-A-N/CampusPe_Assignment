@@ -1,0 +1,7 @@
+cluster,top_terms,n,macroF1,accuracy
+0,"gatik, software, autonomous, 2022",106,0.354,0.368
+1,"data, business, sql, experience",330,0.502,0.515
+2,"accounting, financial, reconciliations, prepare",177,0.591,0.701
+3,"business, requirements, experience, analyst",313,0.437,0.537
+4,"software, design, development, experience",759,0.399,0.426
+5,"sap, tax, business, essential",74,0.407,0.473

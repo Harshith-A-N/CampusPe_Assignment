@@ -1,0 +1,5 @@
+features,double_cv_macroF1,std,folds
+JD-only,0.37,0.052,15
+Resume-only,0.344,0.032,15
+Pair-only (match),0.432,0.034,15
+All 17,0.464,0.03,15
